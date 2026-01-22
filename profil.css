@@ -1,0 +1,113 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Carte */
+.card {
+    background-color: #fff;
+    width: 320px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Avatar */
+.avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    margin-top: 20px;
+    border: 4px solid #6a11cb;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.card:hover .avatar {
+    transform: scale(1.05);
+}
+
+/* Informations */
+.info .name {
+    margin: 15px 0 5px 0;
+    font-size: 22px;
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.role {
+    color: #6a11cb;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+.description {
+    font-size: 14px;
+    color: #555;
+    margin: 0 20px 15px 20px;
+}
+
+/* Boutons */
+.button {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.button button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+/* Bouton message */
+.button button:first-child {
+    background-color: #6a11cb;
+    color: #fff;
+}
+
+.button button:first-child:hover {
+    background-color: #2575fc;
+    transform: scale(1.05);
+}
+
+/* Bouton suivre */
+.button button:last-child {
+    background-color: #eee;
+    color: #333;
+}
+
+.button button:last-child:hover {
+    background-color: #ddd;
+    transform: scale(1.05);
+}
+
+/* Icônes */
+.button i {
+    font-size: 16px;
+}
